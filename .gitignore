@@ -1,0 +1,10 @@
+# Video dan gambar sendiri tak patut naik ke GitHub
+video/*
+!video/LETAK-VIDEO-SINI.txt
+gambar/*
+!gambar/LETAK-GAMBAR-SINI.txt
+siap/*
+!siap/VIDEO-SIAP-SINI.txt
+work/
+.DS_Store
+__pycache__/

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kelas edit video guna Claude</title>
+<style>
+@font-face{font-family:P;src:url(kit/fonts/Poppins-Black.ttf);font-weight:900}
+@font-face{font-family:P;src:url(kit/fonts/Poppins-SemiBold.ttf);font-weight:600}
+@font-face{font-family:I;src:url(kit/fonts/Inter.ttf);font-weight:100 900}
+*{box-sizing:border-box}body{margin:0;background:#fbf6f4;color:#33262b;font:17px/1.6 I,system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:48px 22px 80px}
+h1{font:900 clamp(32px,7vw,50px)/1.1 P;margin:0 0 12px;letter-spacing:-.02em}h2{font:900 25px/1.25 P;margin:52px 0 12px}
+p{margin:0 0 12px}ol,ul{padding-left:24px;margin:0 0 12px}li{margin:8px 0}
+.say{background:#fff;border:1px solid #ecd9dc;border-radius:14px;padding:14px 18px;margin:10px 0;font-weight:560}
+.say small{display:block;font-weight:500;color:#a33c58;margin-bottom:2px}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ecd9dc;padding:11px 10px 11px 0;text-align:left;vertical-align:top}th{font-weight:650}
+b{font-weight:680}code{background:#f3e6e8;padding:1px 6px;border-radius:5px;font-size:.92em}a{color:#a33c58}
+@media print{body{background:#fff}h2{break-after:avoid}.say,tr{break-inside:avoid}}
+</style></head><body><main>
+<h1>Edit video sendiri guna Claude</h1>
+<p>You shoot guna phone, Claude potong dan letak caption. You cuma cakap apa yang you nak.</p>
+
+<h2>Sehari sebelum kelas</h2>
+<ol>
+<li>Buka akaun di <a href="https://claude.ai">claude.ai</a> dan langgan <b>Claude Pro</b> (lebih kurang RM85 sebulan, USD20). Plan free tak boleh guna untuk ni.</li>
+<li>Download <b>Claude desktop app</b> di <a href="https://claude.com/download">claude.com/download</a> dan log in.</li>
+<li>Unzip fail yang you download, letak folder tu dalam <b>Documents</b>. Jangan buka terus dari dalam zip.</li>
+<li>Shoot satu video, 30 hingga 60 saat. Masukkan dalam folder <code>video</code>.</li>
+<li>Buka Claude, tekan tab <b>Code</b>, pilih <b>Local</b>, tekan <b>Open folder</b>, pilih folder yang ada fail <b>MULA-DI-SINI</b> ni terus di dalamnya, kemudian hantar ayat ni:
+<div class="say"><small>Cakap macam ni</small>Check laptop i dah ready ke belum untuk edit video.</div>
+Claude akan minta izin untuk install. Baca dulu, kemudian tekan allow. Kali pertama dia download lebih kurang 2 GB, jadi guna wifi. Siap bila Claude cakap dah <b>ready</b>.</li>
+</ol>
+<p>Pastikan laptop ada ruang kosong sekurang-kurangnya 10 GB.</p>
+
+<h2>Cara shoot supaya senang edit</h2>
+<ul>
+<li>Phone menegak, duduk menghadap tingkap atau lampu.</li>
+<li>Guna mic kecil kalau ada. Tutup TV dan kipas yang bising.</li>
+<li>Salah cakap? Diam 2 saat, ulang <b>satu ayat penuh</b>. Jangan stop recording.</li>
+<li>Tinggalkan ruang kosong atas kepala, untuk title dan caption.</li>
+<li>Pegang produk di paras dada, tulisan menghadap kamera.</li>
+</ul>
+
+<h2>Edit video pertama</h2>
+<div class="say"><small>1. Mula</small>Edit video dalam folder video. Potong semua pause, pilih take terbaik, letak caption. Tunjuk storyboard dulu.</div>
+<div class="say"><small>2. Tengok storyboard, betulkan</small>Caption kedua tu ejaan dia "Pegaga". Title tukar jadi "3 silap masa skincare".</div>
+<div class="say"><small>3. Dah puas hati</small>OK, render.</div>
+<p>Video siap ada dalam folder <code>siap</code>. Kawasan merah dalam storyboard tu tempat button TikTok dan Reels. Dia tak keluar dalam video sebenar.</p>
+
+<h2>Ayat yang selalu guna</h2>
+<table>
+<tr><th>You nak</th><th>Cakap macam ni</th></tr>
+<tr><td>Tukar gaya</td><td>Tukar style jadi cute, warna pink #D9748C.</td></tr>
+<tr><td>Caption kena muka</td><td>Naikkan caption atas kepala.</td></tr>
+<tr><td>Buang satu ayat</td><td>Buang ayat "eh salah" dekat saat 12.</td></tr>
+<tr><td>Laju atau perlahan</td><td>Speed 1.15x.</td></tr>
+<tr><td>Video gelap</td><td>Cerahkan sikit je.</td></tr>
+<tr><td>Letak sticker</td><td>Letak gambar epal dalam folder gambar masa i sebut epal.</td></tr>
+<tr><td>Simpan gaya</td><td>I suka macam ni. Simpan dalam gaya saya.</td></tr>
+</table>
+<p style="margin-top:14px"><b>Satu perkara je setiap kali pun OK.</b> Lagi jelas you cakap, lagi cepat siap. Sebut saat ke berapa dan apa yang you nak.</p>
+
+<h2>Kalau stuck</h2>
+<table>
+<tr><th>Jadi apa</th><th>Buat apa</th></tr>
+<tr><td>Claude kata dah sampai limit</td><td>Tunggu sampai masa reset yang dia tunjuk, kemudian sambung. Kerja you tak hilang.</td></tr>
+<tr><td>Laptop slow</td><td>Cakap: "Guna model small." Tutup app lain.</td></tr>
+<tr><td>Produk nampak terbalik</td><td>Cakap: "Flip video."</td></tr>
+<tr><td>Hujung ayat terpotong</td><td>Cakap: "Ayat dekat saat 20 terpotong, panjangkan sikit."</td></tr>
+<tr><td>Keluar error</td><td>Cakap: "Betulkan error ni." Kalau masih tak jadi, screenshot dan hantar dekat kami.</td></tr>
+</table>
+<p style="margin-top:14px">Jangan share password Claude dengan sesiapa, termasuk kami.</p>
+</main></body></html>
